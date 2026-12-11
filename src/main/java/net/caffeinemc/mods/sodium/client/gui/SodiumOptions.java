@@ -62,13 +62,13 @@ public class SodiumOptions {
     }
 
     public static class Quality {
-        public boolean enableClouds = true;
-        public boolean enableVignette = true;
+        public boolean enableClouds = false;
+        public boolean enableVignette = false;
         // Consumed by LevelColorCache (chunk meshing biome tinting).
-        public int biomeBlendRadius = 2;
+        public int biomeBlendRadius = 0;
         public float cloudHeight = 128.0f;
         // Chunk section fade-in animation duration in milliseconds (chunk section fade-in animation).
-        public int chunkSectionFadeInTime = 3500;
+        public int chunkSectionFadeInTime = 0;
         public final LeavesQuality leavesQuality = new LeavesQuality();
         public final WeatherQuality weatherQuality = new WeatherQuality();
         public final CloudQuality cloudQuality = new CloudQuality();
@@ -90,7 +90,7 @@ public class SodiumOptions {
         public boolean cpuRenderAhead = false;
         public int cpuRenderAheadLimit = 1;
         // Consumed by the GL buffer layer (GlBufferStreamer / NativeBuffer).
-        public boolean useAdvancedStagingBuffers = true;
+        public boolean useAdvancedStagingBuffers = false;
         public boolean enableMemoryTracing = false;
     }
 
