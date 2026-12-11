@@ -25,7 +25,7 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Build
-        run: ./gradlew --no-daemon build
+        run: ./gradlew --no-daemon setupDecompWorkspace build
 
       - name: Upload JARs
         if: success()
