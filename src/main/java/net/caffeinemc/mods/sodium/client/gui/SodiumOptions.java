@@ -46,7 +46,7 @@ public class SodiumOptions {
         // Corresponds to Sodium's "quad splitting" option; translucency sorting reads it directly.
         public QuadSplittingMode quadSplittingMode = QuadSplittingMode.SAFE;
         // Chunk build thread pool size; 0 = automatic (ChunkBuilder computes optimal count).
-        public int chunkBuilderThreads = 0;
+        public int chunkBuilderThreads = 2;
         // Chunk update deferral level (parallel with the translucent-sort setup; see DeferMode).
         public DeferMode chunkBuildDeferMode = DeferMode.ALWAYS;
         // Run occlusion culling on a dedicated async thread.
